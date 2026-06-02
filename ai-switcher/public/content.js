@@ -1,4 +1,4 @@
-console.log("CONTENT SCRIPT LOADED");
+console.log("Script Content Loaded");
 
 chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
   console.log("Received:", request);
